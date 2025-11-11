@@ -1,0 +1,103 @@
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Desktop – 3 columns */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field.full {
+  grid-column: span 3;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background-color: #f9fafb;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+.submit-btn {
+  margin-top: 25px;
+  padding: 10px 20px;
+  background: #7b2ff7;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #5e1cc3;
+}
+
+/* ✅ Tablet responsive (2 columns) */
+@media (max-width: 992px) {
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .form-field.full {
+    grid-column: span 2;
+  }
+}
+
+/* ✅ Mobile responsive (1 column) */
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .form-field.full {
+    grid-column: span 1;
+  }
+
+  input,
+  textarea {
+    font-size: 16px; /* better readability on mobile */
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}
+
+.profile-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .profile-form .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .profile-form .form-row {
+    grid-template-columns: 1fr;
+  }
+}
